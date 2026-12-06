@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #fff6d8, #ffd9c8);
+  color: #382c32;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  width: min(100%, 620px);
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  color: #533d85;
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+p {
+  margin: 10px 0 24px;
+  color: #715e68;
+  font-size: 1.05rem;
+}
+
+canvas {
+  display: block;
+  width: min(100%, 500px);
+  height: auto;
+  margin: 0 auto;
+  border: 8px solid white;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 16px 40px #57445a25;
+}
